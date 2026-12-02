@@ -13,6 +13,12 @@ See README-UPDATE.txt for upgrade notes.
    For production deployments we strongly suggest to use 
    MySQL/MariaDB or PostgreSQL
 
+
+Core servers 11.3.0-p1 (Dec 2, 2026)
+------------------------------------
+ - fix: workflowservice code was compiled against wrong version of xnjs,
+   so workflows were failing for no apparent reason
+
 Core servers 11.3.0 (Nov 23, 2026)
 ----------------------------------
  * General
