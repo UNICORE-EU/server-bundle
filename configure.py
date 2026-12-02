@@ -153,6 +153,10 @@ if config.get("parameters","installcerts")=="SELFSIGNED":
     # setup server credential properties to use the self-signed cert
     for p in ["gwKeystore", "uxKeystore", "xuudbKeystore", "registryKeystore", "wfKeystore"]:
         config.set("parameters", p, "${INSTALL_PATH}/certs/server-credential.pem")
+    # set server DN correctly for ACL and XUUDB
+    config.set("parameters", "xuudbAdminDN", "CN=UNICORE,O=UNICORE,C=EU")
+    config.set("parameters", "uxServerDN", "CN=UNICORE,O=UNICORE,C=EU")
+    config.set("parameters", "wfServerDN", "CN=UNICORE,O=UNICORE,C=EU")
 
 #
 # loop over list of config files and do the substitution

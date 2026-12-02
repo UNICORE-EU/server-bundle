@@ -28,9 +28,9 @@ bin/admin.sh adddn ${wfName} "CN=Demo User,O=UNICORE,C=EU" "nobody" user
 
 
 echo "Adding CN=UNICOREX to XUUDB"
-bin/admin.sh adddn ${registryName} "CN=UNICOREX,O=UNICORE,C=EU" "nobody" server
+bin/admin.sh adddn ${registryName} "${uxServerDN}" "nobody" server
 echo "Adding CN=Workflow to XUUDB"
-bin/admin.sh adddn ${registryName} "CN=Workflow,O=UNICORE,C=EU" "nobody" server
+bin/admin.sh adddn ${registryName} "${wfServerDN}" "nobody" server
 
 cd ..
 

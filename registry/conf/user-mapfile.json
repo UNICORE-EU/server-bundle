@@ -4,7 +4,7 @@
        "user"
      ],
      "xlogin": [
-       "${USER_NAME}"
+       "nobody"
      ],
      "group": []
    },
@@ -14,5 +14,11 @@
      "xlogin": "nobody",
      "group": []
    },
+
+   "CN=UNICORE,O=UNICORE,C=EU": {
+     "role": "server",
+     "xlogin": "nobody",
+     "group": []
+   }
    
 }
