@@ -70,7 +70,7 @@
     <dependency>
       <groupId>eu.unicore</groupId>
       <artifactId>xnjs</artifactId>
-      <version>${unicorex-version}-1</version>
+      <version>${unicorex-version}-2</version>
     </dependency>
     <dependency>
       <groupId>eu.unicore</groupId>

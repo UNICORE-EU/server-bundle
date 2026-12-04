@@ -14,8 +14,10 @@ See README-UPDATE.txt for upgrade notes.
    MySQL/MariaDB or PostgreSQL
 
 
-Core servers 11.3.0-p1 (Dec 2, 2026)
+Core servers 11.3.0-p2 (Dec 4, 2026)
 ------------------------------------
+ - fix: tsi-over-ssh sshclient and session handling was buggy,
+   leading to runtime errors
  - fix: workflowservice code was compiled against wrong version of xnjs,
    so workflows were failing for no apparent reason
 
